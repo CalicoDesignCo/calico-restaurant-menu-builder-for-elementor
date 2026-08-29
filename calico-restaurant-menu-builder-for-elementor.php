@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name:       Calico Restaurant Menu Builder For Elementor
- * Plugin URI:        https://calicodesignstudio.com/plugins/calico-restaurant-menu-builder-for-elementor/
+ * Plugin URI:        https://calicodesign.co/plugins/calico-restaurant-menu-builder-for-elementor/
  * Description:       Build responsive restaurant menus in Elementor with section headings, descriptions, prices, and flexible styling controls.
  * Version:           2.1.0
  * Author:            Calico Design
- * Author URI:        https://calicodesignstudio.com/
+ * Author URI:        https://calicodesign.co/
  * Text Domain:       calico-restaurant-menu-builder-for-elementor
  * Requires at least: 6.5
  * Requires PHP:      7.4
