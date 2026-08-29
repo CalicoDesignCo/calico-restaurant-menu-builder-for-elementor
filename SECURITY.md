@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately through the [Calico Design contact form](https://calicodesignstudio.com/contact/). Begin the message subject or first line with **Security Report: Calico Restaurant Menu Builder For Elementor**.
+Please report suspected vulnerabilities privately through the [Calico Design contact form](https://calicodesign.co/contact/). Begin the message subject or first line with **Security Report: Calico Restaurant Menu Builder For Elementor**.
 
 Include:
 

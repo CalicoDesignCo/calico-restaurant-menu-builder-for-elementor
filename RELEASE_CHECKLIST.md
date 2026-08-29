@@ -5,7 +5,7 @@
 - [x] Confirm no public directory listing currently uses `calico-restaurant-menu-builder-for-elementor` (official API returned 404 on August 6, 2026).
 - [ ] Obtain final approval for the preferred slug during WordPress.org review.
 - [ ] Add the exact, case-sensitive WordPress.org username to the `Contributors` field in `readme.txt`.
-- [ ] Publish the product page at `https://calicodesignstudio.com/plugins/calico-restaurant-menu-builder-for-elementor/`.
+- [ ] Publish the product page at `https://calicodesign.co/plugins/calico-restaurant-menu-builder-for-elementor/`.
 - [ ] Confirm Calico Design's copyright and distribution authorization for all code and artwork.
 - [ ] Run the current official WordPress Plugin Check and resolve or document every result.
 - [ ] Validate `readme.txt` with the WordPress.org readme validator.
