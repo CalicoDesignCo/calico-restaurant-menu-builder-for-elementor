@@ -28,7 +28,9 @@ Elementor Free is sufficient. Elementor Pro is not required.
 
 The plugin does not create custom database tables or settings pages. Widget content is stored by Elementor as part of the page where the widget is used.
 
-The plugin does not collect, transmit, or sell visitor data. It does not set cookies, load remote fonts or scripts, or connect to external services.
+The plugin does not collect, transmit, or sell visitor data. It does not set cookies or load remote fonts or scripts.
+
+For update checks, WordPress periodically requests public release metadata from `https://github.com/CalicoDesignCo/calico-restaurant-menu-builder-for-elementor`. This administrative request does not include menu content or visitor data. If an administrator clicks the standard WordPress "Update now" link, WordPress downloads the installable release ZIP from GitHub. The plugin does not enable automatic updates.
 
 = Plain-text shortcode =
 
@@ -85,7 +87,7 @@ WordPress identifies Elementor as a required dependency. The plugin also avoids 
 
 = Does the plugin collect visitor data or use external services? =
 
-No. It does not collect visitor data, set cookies, or make external requests.
+It does not collect visitor data or set cookies. WordPress connects to the public GitHub repository only to check for plugin releases and, when an administrator manually starts an update, download the release package.
 
 = What happens to my menus if I remove the plugin? =
 
@@ -114,6 +116,7 @@ Use the support forum on the plugin's WordPress.org page. Include your WordPress
 * Improved missing-price rendering, RTL layout, responsive indentation, and mobile behavior.
 * Added the `[rmbfe_restaurant_menu]` shortcode while retaining the legacy shortcode alias.
 * Added Elementor version checks, translations, security hardening, and public-release metadata.
+* Added manual update checking for stable releases in the public GitHub repository.
 
 == Trademark Notice ==
 

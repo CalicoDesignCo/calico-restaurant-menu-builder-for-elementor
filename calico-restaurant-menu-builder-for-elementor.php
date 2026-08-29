@@ -32,10 +32,44 @@ define( 'RMBFE_URL', plugin_dir_url( __FILE__ ) );
 final class RMBFE_Plugin {
 
 	/**
+	 * GitHub update checker instance.
+	 *
+	 * @var object|null
+	 */
+	private $update_checker = null;
+
+	/**
 	 * Register the plugin bootstrap hook.
 	 */
 	public function __construct() {
+		$this->initialize_update_checker();
 		add_action( 'plugins_loaded', array( $this, 'init' ) );
+	}
+
+	/**
+	 * Register manual plugin updates from the public GitHub repository.
+	 *
+	 * @return void
+	 */
+	private function initialize_update_checker() {
+		$library_file = RMBFE_PATH . 'vendor/plugin-update-checker/plugin-update-checker.php';
+
+		if ( ! is_readable( $library_file ) ) {
+			return;
+		}
+
+		require_once $library_file;
+
+		$this->update_checker = \YahnisElsts\PluginUpdateChecker\v5\PucFactory::buildUpdateChecker(
+			'https://github.com/CalicoDesignCo/calico-restaurant-menu-builder-for-elementor/',
+			__FILE__,
+			'calico-restaurant-menu-builder-for-elementor'
+		);
+
+		$this->update_checker->setBranch( 'main' );
+		$this->update_checker->getVcsApi()->enableReleaseAssets(
+			'/^calico-restaurant-menu-builder-for-elementor(?:-v?\d+(?:\.\d+)*)?\.zip$/i'
+		);
 	}
 
 	/**

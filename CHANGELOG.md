@@ -18,3 +18,4 @@ All notable public changes to Calico Restaurant Menu Builder For Elementor are d
 - Corrected responsive multi-price indentation and mobile leader-dot behavior.
 - Added the uniquely prefixed `[rmbfe_restaurant_menu]` shortcode and retained `[restaurant_menu_builder]` as a compatibility alias.
 - Added public documentation, licensing, privacy disclosures, and release guidance.
+- Added manual WordPress update notices and installation from stable releases in the public GitHub repository using Plugin Update Checker 5.7.

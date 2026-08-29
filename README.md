@@ -36,15 +36,31 @@ The legacy `[restaurant_menu_builder]` tag remains available for backward compat
 
 ## Data and privacy
 
-The plugin creates no custom options, database tables, cookies, analytics, telemetry, or external requests. Elementor stores widget settings with the page content. Uninstalling the plugin does not delete that content.
+The plugin creates no custom options, database tables, cookies, analytics, or telemetry. Elementor stores widget settings with the page content. Uninstalling the plugin does not delete that content.
+
+WordPress periodically requests public release metadata from the plugin's [GitHub repository](https://github.com/CalicoDesignCo/calico-restaurant-menu-builder-for-elementor) to check for updates. This administrative request does not include menu content or visitor data.
+
+## GitHub updates
+
+The plugin includes [Plugin Update Checker](https://github.com/YahnisElsts/plugin-update-checker) 5.7 under its MIT license. It compares the installed plugin version with the latest non-prerelease GitHub release or version tag and uses WordPress's standard plugin update interface. Automatic updates are not enabled by the plugin; an administrator starts an update with the normal **Update now** action.
+
+For each stable release:
+
+1. Keep the plugin header version, `RMBFE_VERSION`, readme stable tag, changelog, Git tag, and package version synchronized.
+2. Tag the release as `vX.Y.Z` or `X.Y.Z` in the public repository.
+3. Create a non-prerelease GitHub release for that tag.
+4. Attach the installable ZIP named `calico-restaurant-menu-builder-for-elementor-X.Y.Z.zip`. The ZIP must contain exactly one top-level directory named `calico-restaurant-menu-builder-for-elementor`.
+5. Test **Dashboard > Updates > Check again**, the Plugins-screen notice, **View version details**, and **Update now** from the previous stable version.
+
+Version 2.1.0 only prepares this mechanism. Do not publish a 2.1.1 release until its plugin code and installable ZIP are ready.
 
 ## Support
 
-After publication, use the plugin's WordPress.org support forum for public support. For private security reports, follow [SECURITY.md](SECURITY.md).
+For support, use the repository's support channel or the contact method published by Calico Design. For private security reports, follow [SECURITY.md](SECURITY.md).
 
 ## Development
 
-The development repository is the source of truth. WordPress.org SVN should contain release-ready files only: runtime plugin files in `/trunk` and versioned `/tags`, with directory artwork and screenshots in the repository-level `/assets` folder.
+The development repository is the source of truth. The GitHub updater is intended for direct distribution. Before submitting a build to the WordPress.org Plugin Directory, remove the external updater and follow the current Directory guidelines for update delivery.
 
 ## License
 
