@@ -52,7 +52,7 @@ For each stable release:
 4. Attach the installable ZIP named `calico-restaurant-menu-builder-for-elementor-X.Y.Z.zip`. The ZIP must contain exactly one top-level directory named `calico-restaurant-menu-builder-for-elementor`.
 5. Test **Dashboard > Updates > Check again**, the Plugins-screen notice, **View version details**, and **Update now** from the previous stable version.
 
-Version 2.1.0 only prepares this mechanism. Do not publish a 2.1.1 release until its plugin code and installable ZIP are ready.
+Version 2.1.1 is a version-only release used to verify that installed 2.1.0 copies detect and install a newer GitHub release through WordPress's standard manual update flow.
 
 ## Support
 

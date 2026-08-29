@@ -11,7 +11,7 @@
 - [ ] Confirm the installed directory remains `calico-restaurant-menu-builder-for-elementor` and all saved Elementor menus still render.
 - [ ] Do not opt in to Plugin Update Checker's auto-update metadata or add an `auto_update_plugin` filter.
 
-Version 2.1.0 contains the updater but must remain at 2.1.0 for the first detection test. Do not create a 2.1.1 release until the future update package is ready.
+Version 2.1.0 contains the updater. Version 2.1.1 is the version-only package used for the first live update-detection test.
 
 > The GitHub updater is for direct distribution. A WordPress.org submission build must omit external update delivery and comply with the current Plugin Directory guidelines.
 

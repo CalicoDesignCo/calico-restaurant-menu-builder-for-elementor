@@ -2,6 +2,10 @@
 
 All notable public changes to Calico Restaurant Menu Builder For Elementor are documented here.
 
+## 2.1.1 - 2026-08-29
+
+- Version-only release for testing GitHub-based update delivery. No plugin functionality changed.
+
 ## 2.1.0 - 2026-08-06
 
 - Adopted the final public name and slug: Calico Restaurant Menu Builder For Elementor.

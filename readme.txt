@@ -3,7 +3,7 @@ Tags: restaurant menu, food menu, menu builder, elementor, price list
 Requires at least: 6.5
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.1.0
+Stable tag: 2.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -106,6 +106,10 @@ Use the support forum on the plugin's WordPress.org page. Include your WordPress
 5. The responsive menu with stacked prices on a mobile viewport.
 
 == Changelog ==
+
+= 2.1.1 =
+
+* Version-only release for testing GitHub-based update delivery. No plugin functionality changed.
 
 = 2.1.0 =
 
